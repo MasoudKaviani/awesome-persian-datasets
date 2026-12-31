@@ -360,6 +360,7 @@ A comprehensive, categorized collection of Persian (Farsi) datasets available ac
 | Dataset | Description | Source |
 |---|---|---|
 | [ParsVQA-Caps](https://www.kaggle.com/datasets/maryamsadathashemi/parsvqacaps) | First Persian VQA & image captioning benchmark — ~7.5K images, ~9K human-written captions | Kaggle |
+| [SemMem](https://github.com/amirshnll/image-meorability-based-on-local-images) | 1,000 images with human memorability scores from Iranian adults; combines 830 MemCat images and 170 Iranian images for studying cultural familiarity and visual memory | GitHub |
 
 ## OCR & Scene Text Recognition
 
